@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56404208401",
+    "project_id": "smart-tourism-system-5614f",
+    "storage_bucket": "smart-tourism-system-5614f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56404208401:android:28f55704f86733bf513ab0",
+        "android_client_info": {
+          "package_name": "com.example.smarttourismsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC87YKKdLouQ-Ti5qWqno9cTfdzIcuNtyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
